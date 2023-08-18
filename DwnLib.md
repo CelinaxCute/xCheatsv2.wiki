@@ -91,6 +91,16 @@ string downloadUrl = "https://example.com/release.zip";
 string downloadFolderPath = @"C:\Downloads";
 downloadManager.DownloadAndExtractZip(downloadUrl, downloadFolderPath);
 ```
+**Limited to Release.zip File Names**
+
+### Downloading and Extracting a ZIP File **V2**
+
+```csharp
+string downloadUrl = "https://example.com/meine-datei.zip";
+string downloadFolderPath = @"C:\Downloads";
+downloadManager.DownloadAndExtractZipv2(downloadUrl, downloadFolderPath);
+```
+**With the DownloadAndExtractZipv2 method, you can now easily download and extract ZIP files with random filenames without being limited to a specific filename. This provides increased flexibility and ease of use for your application.**
 
 ### Monitoring Progress Only
 
