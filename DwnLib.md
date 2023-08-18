@@ -43,11 +43,11 @@ downloadManager.DownloadAndExtractZip(downloadUrl, downloadFolderPath);
 
 ```
 
-## Progress Monitoring
+### Progress Monitoring
 You can monitor the download progress by subscribing to the **ProgressChanged** event. The event handler will provide the current progress percentage.
 
 
-## Handling Download Completion
+### Handling Download Completion
 You can handle the download completion by subscribing to the **DownloadCompleted** event. The event handler will receive a **DownloadCompletedEventArgs** object that contains information about the downloaded file and any potential errors.
 
 
